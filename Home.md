@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text. 
@@ -13,11 +17,17 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to!
 
 Welcome to the writing-samples-2 wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=2e9_jfzFr0g"> 
+		<img src="https://img.youtube.com/vi/2e9_jfzFr0g/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 
 
